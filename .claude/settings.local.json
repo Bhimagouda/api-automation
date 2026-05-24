@@ -2,7 +2,14 @@
   "permissions": {
     "allow": [
       "Bash(mvn test-compile:*)",
-      "Bash(mvn dependency:tree)"
+      "Bash(mvn dependency:tree)",
+      "Bash(ps -p 1289 -o pid,command)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X POST http://localhost:8080/checkout -H \"Content-Type: application/json\" -d '{\"orderId\":\"ORD-001\",\"amount\":500,\"currency\":\"USD\"}')",
+      "Bash(ps -p 1779 -o pid,command)",
+      "Bash(curl -s http://localhost:9090/admin/mocks/payment/active)",
+      "Bash(mvn compile *)",
+      "Bash(mvn -f /Users/bhimagoudapatil/Desktop/repos/mockserver/pom.xml compile -q)",
+      "Bash(curl *)"
     ]
   }
 }

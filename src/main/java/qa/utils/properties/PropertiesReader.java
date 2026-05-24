@@ -38,4 +38,8 @@ public class PropertiesReader {
     public int getAPIRetryPollInterval() {
         return Integer.parseInt(properties.getProperty("api.retry.pollInterval"));
     }
+
+    public String getMockServerAdminUrl() {
+        return properties.getProperty("mockserver.admin.url");
+    }
 }

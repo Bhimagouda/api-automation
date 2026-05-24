@@ -15,4 +15,10 @@
             <class name="qa.test.json.JsonTests"/>
         </classes>
     </test>
+
+    <test name="Mock Server Tests">
+        <classes>
+            <class name="qa.test.mockserver.MockServerDemoTest"/>
+        </classes>
+    </test>
 </suite>
